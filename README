@@ -1,0 +1,5 @@
+Problem Statement: OptiFleetX is an intelligent fleet management system designed to efficiently coordinate and monitor a network of delivery vehicles operating across a city. The system dynamically handles delivery requests in real time, ensuring that assignments are optimized based on each delivery’s urgency and location while maintaining fast and efficient updates for new requests, cancellations, or priority changes.
+
+Each delivery in the system is represented as a triplet (deliveryID, urgencyLevel, location), capturing its unique identifier, priority level, and destination. Similarly, each vehicle is represented as a pair (vehicleID, currentLocation), reflecting its identity and present position within the city network.
+
+To achieve optimal decision-making and scalability, OptiFleetX employs advanced data structures and algorithms — primarily priority queues (MinHeaps) for scheduling and graph representations for modeling the city’s routes. These enable the system to efficiently determine the next best assignment, compute shortest paths, and ensure minimal delivery delays even under high operational load.

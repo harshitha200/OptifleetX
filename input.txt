@@ -1,0 +1,43 @@
+# Add Vehicles
+AddVehicle(1,0)
+AddVehicle(2,3)
+AddVehicle(3,5)
+
+# Add Deliveries
+AddDelivery(101,5,4)
+AddDelivery(102,3,2)
+AddDelivery(103,4,3)
+AddDelivery(104,7,6)
+AddDelivery(105,2,1)
+
+# Update delivery urgency
+UpdateDelivery(102,6)
+UpdateDelivery(105,5)
+
+# Cancel deliveries
+CancelDelivery(103)
+CancelDelivery(999)  # Non-existent delivery, should handle gracefully
+
+# Assign deliveries to vehicles
+AssignVehicle(1)
+AssignVehicle(2)
+AssignVehicle(3)
+
+# Get next delivery (priority delivery)
+GetNextDelivery()
+GetNextDelivery()
+
+# Add more deliveries
+AddDelivery(106,8,7)
+AddDelivery(107,3,0)
+
+# Assign again
+AssignVehicle(1)
+AssignVehicle(2)
+
+# Update delivery after assignment
+UpdateDelivery(107,9)
+
+# Get next delivery
+GetNextDelivery()
+GetNextDelivery()
